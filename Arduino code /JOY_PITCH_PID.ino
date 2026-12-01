@@ -66,15 +66,15 @@ void loop() {
     balanceActive = !balanceActive;
     if (balanceActive) {
       Serial.println("Balance ON");
-      offsetAngle = 0;    
-      integral = 0;       
+      offsetAngle = 0;
+      integral = 0;
       previous_error = 0;
     } else {
       Serial.println("Balance OFF");
       motorLeft.writeMicroseconds(1000);
       motorRight.writeMicroseconds(1000);
     }
-    delay(200); 
+    delay(200);
   }
   lastSWState = currentSWState;
 
